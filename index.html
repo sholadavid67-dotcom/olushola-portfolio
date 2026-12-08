@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olushola Automation | AI &amp; Workflow Automation Agency</title>
+  <meta name="description" content="Custom n8n workflow automation, AI Vision auditors, and back-office integrations built for founders and operations teams." />
+  <script>
+    const CONFIG = {
+      formUrl: "https://app.olusholaautomation.com.ng/form/c6933a5d-151d-4a6b-9e3b-aabc76c42fd1",
+      whatsapp: "2347030859516",
+      linkedin: "https://www.linkedin.com/in/olushola-omoshowon-1571a5104"
+    };
+  </script>
+  <style>
+    :root { --bg: #060913; --card: #0f172a; --card-alt: #0b1120; --border: #1e293b; --text: #f8fafc; --muted: #94a3b8; --blue: #3b82f6; --blue-dark: #2563eb; --green: #10b981; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+    body { line-height: 1.65; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header { position: sticky; top: 0; z-index: 50; background: rgba(6,9,19,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; }
+    .logo-badge { background: linear-gradient(135deg, #3b82f6, #1d4ed8); width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; font-size: 0.85rem; }
+    .logo span { color: var(--blue); }
+    .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:hover { color: #fff; }
+    .btn { display: inline-block; background: var(--blue-dark); color: #fff; padding: 12px 24px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; transition: 0.2s; border: 1px solid transparent; }
+    .btn:hover { background: var(--blue); transform: translateY(-1px); }
+    .btn-outline { background: rgba(15,23,42,0.85); border-color: #334155; color: #e2e8f0; }
+    .btn-outline:hover { border-color: var(--blue); background: #0f172a; }
+    .hero { text-align: center; padding: 88px 24px 68px; background: radial-gradient(circle at top center, rgba(59,130,246,0.18), transparent 60%); border-bottom: 1px solid var(--border); }
+    .pill { display: inline-block; padding: 6px 14px; border-radius: 99px; background: rgba(59,130,246,0.12); border: 1px solid rgba(59,130,246,0.35); color: #60a5fa; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 22px; }
+    .hero h1 { max-width: 840px; margin: 0 auto; font-size: clamp(2.1rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+    .hero h1 span { background: linear-gradient(90deg, #60a5fa, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { max-width: 660px; margin: 20px auto 32px; color: var(--muted); font-size: 1.08rem; }
+    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; max-width: 960px; margin: 52px auto 0; }
+    .stat-box { background: rgba(15,23,42,0.75); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .stat-num { font-size: 1.65rem; font-weight: 800; color: #fff; }
+    .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    section { padding: 80px 0; border-bottom: 1px solid var(--border); }
+    .eyebrow { color: var(--blue); font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    h2 { font-size: 2rem; font-weight: 800; margin-top: 6px; margin-bottom: 12px; }
+    .subhead { color: var(--muted); max-width: 650px; margin-bottom: 38px; font-size: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; transition: 0.2s; }
+    .card:hover { border-color: rgba(59,130,246,0.5); transform: translateY(-2px); }
+    .card h3 { font-size: 1.18rem; font-weight: 700; margin-bottom: 12px; color: #fff; }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+    .case-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .tag { display: inline-block; font-size: 0.74rem; font-weight: 700; color: #60a5fa; background: rgba(59,130,246,0.12); padding: 4px 10px; border-radius: 6px; }
+    .tools { font-size: 0.75rem; color: #64748b; font-weight: 600; }
+    .case-block { margin-top: 12px; font-size: 0.91rem; color: var(--muted); }
+    .case-block strong { color: #e2e8f0; }
+    .impact-box { margin-top: 16px; padding: 12px 14px; border-radius: 10px; background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.28); color: #34d399; font-size: 0.88rem; font-weight: 600; }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 14px; }
+    .faq-item h4 { font-size: 1.02rem; font-weight: 700; color: #fff; margin-bottom: 6px; }
+    .faq-item p { font-size: 0.92rem; color: var(--muted); }
+    .form-box { max-width: 760px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
+    iframe { width: 100%; height: 680px; border: 0; display: block; }
+    footer { padding: 36px 0; color: var(--muted); font-size: 0.9rem; }
+    .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .foot-links { display: flex; gap: 20px; }
+    .foot-links a:hover { color: #fff; }
+    @media (max-width: 720px) { .nav-links { display: none; } .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo"><div class="logo-badge">OA</div>Olushola<span>Automation</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#workflows">Case Studies</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#audit" class="btn">Book Free Audit</a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <div class="pill">AI &amp; Workflow Automation Studio</div>
+      <h1>Eliminate Repetitive Busywork with <span>Custom AI &amp; n8n Automations</span></h1>
+      <p>I design and deploy reliable 24/7 automation systems that connect your WhatsApp, Telegram, Email, Finance Ledger, and AI models—helping founders and teams reclaim 15+ hours every week without hiring extra staff.</p>
+      <div class="hero-btns">
+        <a href="#audit" class="btn">Request Your Free Automation Audit &rarr;</a>
+        <a href="#workflows" class="btn btn-outline">Inspect Live Case Studies</a>
+      </div>
+      <div class="stats">
+        <div class="stat-box"><div class="stat-num">&lt; 5 Sec</div><div class="stat-label">Automated Lead &amp; Receipt Processing</div></div>
+        <div class="stat-box"><div class="stat-num">15+ Hrs/Wk</div><div class="stat-label">Manual Admin Time Eliminated</div></div>
+        <div class="stat-box"><div class="stat-num">100%</div><div class="stat-label">Automated Duplicate &amp; Error Guardrails</div></div>
+        <div class="stat-box"><div class="stat-num">24/7</div><div class="stat-label">Self-Hosted Production Reliability</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <div class="eyebrow">What I Build</div>
+      <h2>High-ROI Systems Tailored to Your Operations</h2>
+      <p class="subhead">Every workflow is custom-engineered around your existing tools, approval rules, and local payment or communication channels.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>⚡ Instant Lead Capture &amp; CRM Sync</h3>
+          <p>Capture inquiries from web forms, LinkedIn, or messaging apps, structure them in Google Sheets or your CRM, notify your phone with one-tap WhatsApp reply links, and send branded confirmation emails automatically.</p>
+        </div>
+        <div class="card">
+          <h3>🧾 AI Vision Finance &amp; Receipt Auditors</h3>
+          <p>Turn snapped receipt photos and bank transfer screenshots into verified ledger entries using multimodal AI Vision—complete with duplicate blocking, high-spend approval routing, and automatic Google Drive filing.</p>
+        </div>
+        <div class="card">
+          <h3>🔄 Event, Booking &amp; Operations Engines</h3>
+          <p>Automate end-to-end attendee registration, 1-click admin approval emails, collision-free ticket generation, timezone-locked countdown reminders, and 2-second mobile gate check-ins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflows" style="background: rgba(15,23,42,0.35);">
+    <div class="container">
+      <div class="eyebrow">Proven Production Systems</div>
+      <h2>Real-World Case Studies Running Live Today</h2>
+      <p class="subhead">A closer look at the exact bottlenecks solved, architectures built, and measurable results delivered.</p>
+      <div class="grid-2">
+        <div class="card">
+        <img src="finance-ledger.png" alt="AI Receipt Auditor n8n Workflow" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; border:1px solid #1e293b; margin-bottom:16px;" />
+
+          <div class="case-top">
+            <span class="tag">AI Vision &amp; Finance Ops</span>
+            <span class="tools">Telegram &bull; Gemini Vision &bull; Sheets &bull; Drive</span>
+          </div>
+          <h3>Multimodal AI Receipt Auditor &amp; Cashflow Tracker</h3>
+          <div class="case-block"><strong>The Bottleneck:</strong> Snapped expense receipts and bank transfer screenshots piled up in chat threads, requiring manual spreadsheet entry and risking duplicate claims or lost proof of payment.</div>
+          <div class="case-block"><strong>The Solution:</strong> Built a Telegram-to-Gemini Vision OCR pipeline that extracts vendor, date, currency, category, and amount into JSON, checks existing rows to block duplicates, routes high-spend expenses (&gt;₦50k / $50) for 1-click approval, renames &amp; archives receipts to Google Drive, and replies with an HTML monthly spend card.</div>
+          <div class="impact-box">Impact: Receipt-to-ledger reconciliation reduced from 15 minutes per receipt to 4 seconds with zero duplicate entries.</div>
+        </div>
+
+        <div class="card">
+         <img src="lead-intake.png" alt="Client Lead Intake n8n Workflow" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; border:1px solid #1e293b; margin-bottom:16px;" />
+
+          <div class="case-top">
+            <span class="tag">Sales &amp; Client Onboarding</span>
+            <span class="tools">n8n Forms &bull; Telegram &bull; Brevo SMTP</span>
+          </div>
+          <h3>Zero-Latency Client Lead Intake &amp; Auto-Responder</h3>
+          <div class="case-block"><strong>The Bottleneck:</strong> High-intent prospects submitted inquiries and waited hours for a follow-up response, leading to cold leads and missed consultations.</div>
+          <div class="case-block"><strong>The Solution:</strong> Engineered an instant intake pipeline that validates submissions, fires a real-time mobile Telegram alert containing a pre-filled one-tap WhatsApp chat link, and dispatches a custom HTML confirmation email via authenticated domain SMTP.</div>
+          <div class="impact-box">Impact: Lead response time cut from hours to under 5 seconds—24 hours a day.</div>
+        </div>
+
+        <div class="card">
+         <img src="event-suite.png" alt="Event Operations n8n Workflow" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; border:1px solid #1e293b; margin-bottom:16px;" />
+         <img src="event-suite1.png" alt="Event Operations n8n Workflow" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; border:1px solid #1e293b; margin-bottom:16px;" />
+         <img src="event-suite2.png" alt="Event Operations n8n Workflow" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; border:1px solid #1e293b; margin-bottom:16px;" />
+
+
+          <div class="case-top">
+            <span class="tag">Events &amp; Access Control</span>
+            <span class="tools">n8n &bull; Gmail Approval &bull; Google Sheets</span>
+          </div>
+          <h3>3-Stage Event Registration, Reminders &amp; Door Check-In Suite</h3>
+          <div class="case-block"><strong>The Bottleneck:</strong> Screening registrations manually, issuing unique entry codes, sending timely reminders, and checking guests in at the gate created long queues and administrative stress.</div>
+          <div class="case-block"><strong>The Solution:</strong> Built a connected 3-workflow engine: (1) 1-click Gmail admin approval with collision-free ticket generation, (2) a Lagos-timezone (`Africa/Lagos`) scheduler sending 7-day, 3-day, 1-day, and event-morning blasts, and (3) a mobile usher check-in form that verifies passes and blocks duplicate entries in real time.</div>
+          <div class="impact-box">Impact: 100% automated attendee lifecycle and 2-second gate verification with zero duplicate pass abuse.</div>
+        </div>
+
+        <div class="card">
+         <img src="github-backup.png" alt="GitHub Backup n8n Workflow" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; border:1px solid #1e293b; margin-bottom:16px;" />
+
+          <div class="case-top">
+            <span class="tag">DevOps &amp; Infrastructure</span>
+            <span class="tools">n8n REST API &bull; GitHub API &bull; Telegram</span>
+          </div>
+          <h3>Automated Daily GitHub Version Control &amp; Health Monitor</h3>
+          <div class="case-block"><strong>The Bottleneck:</strong> Running mission-critical production automations without automated off-site version backups risked losing complex workflow logic during updates.</div>
+          <div class="case-block"><strong>The Solution:</strong> Created a scheduled daily DevOps pipeline that queries the self-hosted n8n REST API, diffs and upserts every workflow JSON directly into a private GitHub repository, and pushes a daily Telegram health heartbeat.</div>
+          <div class="impact-box">Impact: Full version-controlled disaster recovery and daily uptime visibility with zero manual effort.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="eyebrow">Simple Engagement Process</div>
+      <h2>From Manual Bottleneck to Autopilot in 3 Steps</h2>
+      <p class="subhead">No bloated retainers or confusing jargon—just fast, reliable systems built for measurable ROI.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="tag">Step 01</div>
+          <h3>Free 15-Minute Workflow Audit</h3>
+          <p>Submit the repetitive tasks slowing your team down. I review your current tools and map out the exact automation blueprint and time savings.</p>
+        </div>
+        <div class="card">
+          <div class="tag">Step 02</div>
+          <h3>Custom Build, Guardrails &amp; Testing</h3>
+          <p>I build and stress-test your workflows with duplicate checks, human-in-the-loop approvals, and instant error alerts so nothing breaks silently.</p>
+        </div>
+        <div class="card">
+          <div class="tag">Step 03</div>
+          <h3>Launch, Handover &amp; Walkthrough</h3>
+          <p>Your system goes live on your infrastructure with full documentation and a clear walkthrough so your team stays in complete control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background: rgba(15,23,42,0.35);">
+    <div class="container" style="max-width: 820px;">
+      <div class="eyebrow">Common Questions</div>
+      <h2>Frequently Asked Questions</h2>
+      <p class="subhead">Everything you need to know before automating your operations.</p>
+      <div class="faq-item">
+        <h4>Do I have to pay expensive monthly SaaS subscriptions?</h4>
+        <p>No. I specialize in cost-efficient architectures using self-hosted n8n and native integrations with tools you already use (Google Workspace, Telegram, WhatsApp, CRM, and bank/payment APIs)—keeping ongoing software costs minimal.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How fast can a custom workflow be built and deployed?</h4>
+        <p>Most single workflows (such as lead capture, receipt auditing, or automated reporting) are built, tested, and deployed within 3 to 5 business days. Multi-workflow operational suites typically take 1 to 2 weeks.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Who owns the workflows and business data?</h4>
+        <p>You retain 100% ownership of your workflows, credentials, spreadsheets, and customer data. Everything runs inside your own accounts with encrypted connections.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What happens if we want to add new features later?</h4>
+        <p>Every workflow is modular and documented. We can easily plug in new branches—such as WhatsApp notifications, payment gateway webhooks, or AI agents—as your operations grow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="audit" style="text-align: center;">
+    <div class="container">
+      <div class="eyebrow">Start Automating</div>
+      <h2>Tell Me What You Want to Automate</h2>
+      <p class="subhead" style="margin: 0 auto 32px;">Fill out the quick audit form below—my n8n automation will alert me immediately and send your confirmation email within seconds.</p>
+      <div class="form-box">
+        <iframe id="leadFrame" title="Olushola Automation Lead Intake Form" loading="lazy"></iframe>
+      </div>
+      <p style="margin-top: 14px; font-size: 0.85rem; color: var(--muted);">
+        Form not loading? <a id="leadLink" target="_blank" rel="noopener" style="color: #60a5fa; text-decoration: underline;">Open intake form in a new tab &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot">
+      <p>&copy; 2026 <strong style="color:#fff;">Olushola Automation</strong>. Lagos, Nigeria &bull; Serving Clients Worldwide.</p>
+      <div class="foot-links">
+        <a href="mailto:updates@olusholaautomation.com.ng">Email</a>
+        <a id="waLink" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="liLink" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('leadFrame').src = CONFIG.formUrl;
+    document.getElementById('leadLink').href = CONFIG.formUrl;
+    document.getElementById('waLink').href = 'https://wa.me/' + CONFIG.whatsapp;
+    document.getElementById('liLink').href = CONFIG.linkedin;
+  </script>
+</body>
+</html>
+
